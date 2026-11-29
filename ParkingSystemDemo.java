@@ -75,5 +75,6 @@ public class ParkingSystemDemo {
 
         vehicle1.displayParkingDetails();
         vehicle2.displayParkingDetails();
+        System.out.println("\n\nName: Kinshuk Shetty\nUSN: 1WN25CS110");
     }
 }

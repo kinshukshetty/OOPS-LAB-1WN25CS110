@@ -29,5 +29,6 @@ public class studentDemo {
 
         System.out.println("\nStudent 3:");
         s3.display();
+        System.out.println("\n\nName: Kinshuk Shetty\nUSN: 1WN25CS110");
     }
 }

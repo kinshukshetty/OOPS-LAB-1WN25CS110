@@ -49,6 +49,7 @@ public class RailwayReservationSystem {
         System.out.println("=== Railway Reservation Management System ===");
 
         while (!exit) {
+            booked=false;
             trainCoach.displaySeats();
             System.out.print("\nEnter seat number to book (1-5) or 0 to exit: ");
 
@@ -63,6 +64,7 @@ public class RailwayReservationSystem {
 
                 
                 trainCoach.reserveSeat(seatChoice);
+                booked=true;
 
             } catch (SeatAlreadyBookedException e) {
                 System.out.println("Booking Failed: " + e.getMessage());
@@ -80,7 +82,7 @@ public class RailwayReservationSystem {
                 }
             }
         }
-
+        System.out.println("\n\nName: Kinshuk Shetty\nUSN: 1WN25CS110");
         scanner.close();
     }
 }

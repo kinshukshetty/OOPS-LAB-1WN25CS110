@@ -53,5 +53,6 @@ public class EnergyDemo {
         System.out.println("=== Wind Energy Source Details ===");
         s2.displayDetails();
         System.out.printf("Efficiency       : %.2f%%\n", s2.calculateEfficiency());
+        System.out.println("\n\nName: Kinshuk Shetty\nUSN: 1WN25CS110");
     }
 }

@@ -51,7 +51,7 @@ public class EmailProcessor {
         String secondEmail = scanner.nextLine();
         boolean areEqual = email.equalsIgnoreCase(secondEmail.trim());
         System.out.println("10. Are the two emails identical (ignoring case)? " + areEqual);
-
+        System.out.println("\n\nName: Kinshuk Shetty\nUSN: 1WN25CS110");
         scanner.close();
     }
 }
